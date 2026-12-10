@@ -11,7 +11,11 @@
 -- Run the tests:  runghc 13_ascending.hs
 
 ascending :: Ord a => [a] -> Bool
-ascending = undefined
+ascending [] = True
+ascending [x] = True
+ascending (x: y: xs)
+  | x <= y && ascending (y:xs) = True
+  | otherwise = False
 
 
 -- Tests ---------------------------------------------------------------------

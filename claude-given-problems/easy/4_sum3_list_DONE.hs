@@ -12,8 +12,8 @@
 -- Run the tests:  runghc 4_sum3_list.hs
 
 sum3List :: [Int] -> Int
-sum3List = undefined
-
+sum3List [] = 0
+sum3List (x:xs) = x + sum3List xs
 
 -- Tests ---------------------------------------------------------------------
 

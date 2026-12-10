@@ -11,7 +11,10 @@
 -- Run the tests:  runghc 11_count_x.hs
 
 countX :: Eq a => a -> [a] -> Int
-countX = undefined
+countX a [] = 0
+countX a (x:xs)
+  | x == a = 1 + countX a xs
+  |otherwise = countX a xs
 
 
 -- Tests ---------------------------------------------------------------------

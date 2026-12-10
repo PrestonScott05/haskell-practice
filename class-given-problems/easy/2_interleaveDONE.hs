@@ -12,7 +12,9 @@
 -- Run the tests:  runghc 2_interleave.hs
 
 interleave :: [a] -> [a] -> [a]
-interleave = undefined
+interleave [] ys = ys
+interleave xs [] = xs
+interleave (x:xs) (y:ys) = x : y : interleave xs ys
 
 
 -- Tests ---------------------------------------------------------------------

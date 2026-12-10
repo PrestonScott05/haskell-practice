@@ -13,10 +13,14 @@
 -- Run the tests:  runghc 1_nested_ascending.hs
 
 ascending :: Ord a => [a] -> Bool
-ascending = undefined
+ascending [] = True
+ascending [x] = True
+ascending (x:y:xs)
+  | x <= y && ascending (y:xs) = True
+  | otherwise = False
 
 nestedAscending :: Ord a => [[a]] -> Bool
-nestedAscending = undefined
+nestedAscending xs = and (map ascending xs)
 
 
 -- Tests ---------------------------------------------------------------------

@@ -12,8 +12,17 @@
 --
 -- Run the tests:  runghc 1_shares_element.hs
 
+contains :: Eq a => a -> [a] -> Bool
+contains a [] = False
+contains a (x:xs)
+  | a == x = True
+  | otherwise = contains a xs
+
 sharesElement :: Eq a => [a] -> [a] -> Bool
-sharesElement = undefined
+sharesElement [] ys = False
+sharesElement (x:xs) ys
+  | contains x ys = True
+  | otherwise = sharesElement xs ys
 
 
 -- Tests ---------------------------------------------------------------------

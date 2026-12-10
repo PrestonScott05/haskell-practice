@@ -13,7 +13,10 @@
 -- Run the tests:  runghc 12_all_bigger.hs
 
 allBigger :: Int -> [Int] -> Bool
-allBigger = undefined
+allBigger a [] = True
+allBigger a (x:xs) 
+  | x > a  && allBigger a xs = True
+  | otherwise = False
 
 
 -- Tests ---------------------------------------------------------------------

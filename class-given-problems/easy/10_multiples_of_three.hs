@@ -12,9 +12,12 @@
 -- Hint: x `mod` 3 is the remainder of x divided by 3.
 --
 -- Run the tests:  runghc 10_multiples_of_three.hs
+isMultipleOfThree :: Int -> Bool
+isMultipleOfThree x = x `mod` 3 == 0
 
 multiplesOfThree :: [Int] -> [Int]
-multiplesOfThree = undefined
+multiplesOfThree [] = []
+multiplesOfThree xs = filter isMultipleOfThree xs
 
 
 -- Tests ---------------------------------------------------------------------

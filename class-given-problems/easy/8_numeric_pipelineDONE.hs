@@ -16,16 +16,16 @@
 -- Run the tests:  runghc 8_numeric_pipeline.hs
 
 addSeven :: Int -> Int
-addSeven = undefined
+addSeven x = x + 7
 
 triple :: Int -> Int
-triple = undefined
+triple x = x * 3
 
 subtractTwo :: Int -> Int
-subtractTwo = undefined
+subtractTwo x = x - 2
 
 numericPipeline :: Int -> Int
-numericPipeline = undefined
+numericPipeline = subtractTwo . triple . addSeven
 
 
 -- Tests ---------------------------------------------------------------------

@@ -14,13 +14,13 @@
 -- Run the tests:  runghc 9_quadruple_octuple.hs
 
 double :: Num a => a -> a
-double = undefined
+double a = a * 2
 
 quadruple :: Num a => a -> a
-quadruple = undefined
+quadruple a = a * 4
 
 octuple :: Num a => a -> a
-octuple = undefined
+octuple a = a * 8
 
 
 -- Tests ---------------------------------------------------------------------

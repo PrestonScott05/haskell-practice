@@ -11,7 +11,8 @@
 -- Run the tests:  runghc 6_my_length.hs
 
 myLength :: [a] -> Int
-myLength = undefined
+myLength [] = 0
+myLength (x : xs) = 1 + myLength xs
 
 
 -- Tests ---------------------------------------------------------------------

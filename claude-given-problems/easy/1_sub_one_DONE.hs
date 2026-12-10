@@ -23,5 +23,5 @@ main = do
 
 check :: (Eq a, Show a) => a -> a -> IO ()
 check got want
-  | got == want = putStrLn "PASS"
+| got == want = putStrLn "PASS"
   | otherwise   = putStrLn ("FAIL: got " ++ show got ++ ", expected " ++ show want)

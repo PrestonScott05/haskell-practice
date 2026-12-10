@@ -13,7 +13,11 @@
 -- Run the tests:  runghc 14_my_append.hs
 
 myAppend :: [a] -> [a] -> [a]
-myAppend = undefined
+myAppend [] [] = []
+myAppend xs [] = xs
+myAppend [] ys = ys
+myAppend (x:xs) ys = x : myAppend xs ys
+
 
 
 -- Tests ---------------------------------------------------------------------

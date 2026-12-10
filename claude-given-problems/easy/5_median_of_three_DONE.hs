@@ -10,9 +10,13 @@
 -- Run the tests:  runghc 5_median_of_three.hs
 
 medianOfThree :: Int -> Int -> Int -> Int
-medianOfThree = undefined
-
-
+medianOfThree a b c
+  | b >= a && b <= c = b
+  | b >= c && b <= a = b
+  | a >= b && a <= c = a
+  | a >= c && a <= b = a
+  | c >= a && c <= b = c
+  | c >= b && c <= a = c
 -- Tests ---------------------------------------------------------------------
 
 main :: IO ()

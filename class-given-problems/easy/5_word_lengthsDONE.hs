@@ -11,8 +11,10 @@
 --
 -- Run the tests:  runghc 5_word_lengths.hs
 
+
+
 wordLengths :: [String] -> [Int]
-wordLengths = undefined
+wordLengths xs = map (\x -> length x) xs
 
 
 -- Tests ---------------------------------------------------------------------

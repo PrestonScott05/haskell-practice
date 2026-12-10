@@ -12,8 +12,8 @@
 -- Run the tests:  runghc 8_my_last.hs
 
 myLast :: [a] -> a
-myLast = undefined
-
+myLast [x] = x
+myLast (_ : xs) = myLast xs 
 
 -- Tests ---------------------------------------------------------------------
 

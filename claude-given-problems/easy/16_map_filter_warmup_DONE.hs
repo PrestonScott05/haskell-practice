@@ -13,17 +13,16 @@
 -- Run the tests:  runghc 16_map_filter_warmup.hs
 
 doubleAll :: [Int] -> [Int]
-doubleAll = undefined
+doubleAll xs = map (*2) xs
 
 onlyPositive :: [Int] -> [Int]
-onlyPositive = undefined
+onlyPositive xs = filter (>0) xs
 
 addToAll :: Int -> [Int] -> [Int]
-addToAll = undefined
-
+addToAll x xs = map(+x) xs
 -- first letter of each word (assume no empty strings)
 firstLetters :: [String] -> String
-firstLetters = undefined
+firstLetters xs = map (\(x:_) -> x) xs
 
 
 -- Tests ---------------------------------------------------------------------

@@ -11,7 +11,8 @@
 -- Run the tests:  runghc 15_my_reverse.hs
 
 myReverse :: [a] -> [a]
-myReverse = undefined
+myReverse [] = []
+myReverse (x:xs) = myReverse xs ++ [x]
 
 
 -- Tests ---------------------------------------------------------------------

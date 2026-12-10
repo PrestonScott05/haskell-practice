@@ -11,7 +11,9 @@
 -- Run the tests:  runghc 3_every_other.hs
 
 everyOther :: [a] -> [a]
-everyOther = undefined
+everyOther [] = []
+everyOther [x] = [x]
+everyOther (x : _ : xs) = x : everyOther xs
 
 
 -- Tests ---------------------------------------------------------------------

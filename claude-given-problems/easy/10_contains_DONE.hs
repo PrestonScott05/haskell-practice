@@ -13,7 +13,10 @@
 -- Run the tests:  runghc 10_contains.hs
 
 contains :: Eq a => a -> [a] -> Bool
-contains = undefined
+contains a [] = False
+contains a (x:xs) 
+  | x == a = True
+  | otherwise = contains a xs
 
 
 -- Tests ---------------------------------------------------------------------

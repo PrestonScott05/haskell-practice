@@ -13,7 +13,8 @@
 -- Run the tests:  runghc 9_product_list.hs
 
 productList :: [Int] -> Int
-productList = undefined
+productList [] = 1
+productList (x:xs) = x * productList xs
 
 
 -- Tests ---------------------------------------------------------------------

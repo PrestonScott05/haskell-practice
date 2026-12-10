@@ -12,7 +12,8 @@
 -- Run the tests:  runghc 7_increment_all.hs
 
 incrementAll :: Num a => [[a]] -> [[a]]
-incrementAll = undefined
+incrementAll [] = []
+incrementAll xs = map (map (+1)) xs
 
 
 -- Tests ---------------------------------------------------------------------

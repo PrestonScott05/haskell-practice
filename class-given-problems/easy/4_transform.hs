@@ -7,12 +7,13 @@
 -- Examples:
 --   transform 2 3 [1,2,3,4]  -> [5,7,9,11]
 --   transform 1 0 [4,5,6]    -> [4,5,6]
+--   transform 1 0 [4,5,6]    -> [4,5,6]
 --   transform 0 7 [1,2,3]    -> [7,7,7]
 --
 -- Run the tests:  runghc 4_transform.hs
 
 transform :: Num a => a -> a -> [a] -> [a]
-transform = undefined
+transform a b xs = map (\x -> ((x * a) + b)) xs
 
 
 -- Tests ---------------------------------------------------------------------

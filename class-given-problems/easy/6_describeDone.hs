@@ -13,10 +13,13 @@
 -- Run the tests:  runghc 6_describe.hs
 
 classify :: Int -> String
-classify = undefined
+classify x
+  | x < 0 = "negative"
+  | x > 0 = "positive"
+  | x == 0 = "zero"
 
 describe :: [Int] -> [String]
-describe = undefined
+describe xs = map (\x -> classify x) xs
 
 
 -- Tests ---------------------------------------------------------------------
